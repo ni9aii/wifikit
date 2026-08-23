@@ -326,9 +326,7 @@ dependencies = [
 
 [[package]]
 name = "rlabs-prism"
-version = "0.1.0"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fe30f63b6951ea98ca3caeb1c398d4a5357f4991722b995c3314c46bbc5b3e0c"
+version = "0.1.2"
 dependencies = [
  "crossterm",
  "libc",
